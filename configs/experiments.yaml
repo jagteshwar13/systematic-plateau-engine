@@ -1,0 +1,19 @@
+universe:
+  - SPY
+  - "^NSEI"
+  - "^HSI"
+
+start_date: "2008-01-01"
+end_date: null
+trading_days: 252
+risk_free_annual: 0.0
+
+friction:
+  base_bps_per_side: 5.0
+  multipliers: [0.0, 1.0, 2.0]
+
+walkforward:
+  train_window_days: 756      # ~3 years
+  step_days: 63               # ~quarterly rebalance
+  min_trades_floor: 20
+  switch_margin: 0.15
